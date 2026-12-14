@@ -1,10 +1,27 @@
 ![LangChain Academy](https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/66e9eba1020525eea7873f96_LCA-big-green%20(2).svg)
 
-## This copy
+# LangChain Academy
 
-My working copy of the [LangChain Academy LangGraph course](https://github.com/langchain-ai/langchain-academy).
+My working copy of the [LangChain Academy Introduction to LangGraph course](https://github.com/langchain-ai/langchain-academy).
 
-Module 1 is run locally in `lc-academy-env` on Python 3.13. In `module-1/chain.ipynb` the chat model is `gpt-5-nano`, and `multiply` is bound with `tool_choice="multiply"` so the model requests the tool instead of answering the product itself.
+The course is a set of notebooks. Each module folder has the lesson notebooks, and modules 1 to 5 also have a `studio` folder for LangGraph Studio.
+
+| Module | What you learn |
+| --- | --- |
+| 0 | Setup |
+| 1 | Chains, tools, agents, and short-term memory |
+| 2 | State, messages, and reducers |
+| 3 | Streaming, breakpoints, editing state, and time travel |
+| 4 | Parallelization, subgraphs, map-reduce, and a research assistant |
+| 5 | Long-term memory: store, profile, collection, and a memory agent |
+| 6 | Deploy the agent, connect to it, and create assistants |
+
+Local notes for this copy:
+
+- Notebooks run in `lc-academy-env` on Python 3.13. That folder is not committed.
+- In `module-1/chain.ipynb` the chat model is `gpt-5-nano`, and `multiply` is bound with `tool_choice="multiply"` so the model requests the tool.
+- API keys stay in gitignored `.env` files.
+- Module 6 deployment files are in `module-6/deployment`. `docker-compose.yml` is gitignored because it can hold keys. Start from `docker-compose-example.yml`.
 
 ## Introduction
 

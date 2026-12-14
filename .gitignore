@@ -219,3 +219,7 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 module-6/deployment/docker-compose.yml
+
+# SQLite runtime files
+*.db-shm
+*.db-wal
